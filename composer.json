@@ -1,4 +1,5 @@
 {
+    "minimum-stability": "dev",
     "name": "simplesamlphp/xml-ws-policy",
     "description": "WS-Policy PHP library",
     "license": "LGPL-2.1-or-later",
@@ -14,13 +15,13 @@
         "ext-dom": "*",
         "ext-spl": "*",
 
-        "simplesamlphp/xml-common": "~3.0",
-        "simplesamlphp/xml-wss-core": "~2.0"
+        "simplesamlphp/xml-common": "dev-bugfix/no-normalization",
+        "simplesamlphp/xml-wss-core": "dev-bugfix/no-normalization"
     },
     "require-dev": {
         "phpunit/phpunit": "^13.3",
         "simplesamlphp/simplesamlphp-test-framework": "~2.0",
-        "simplesamlphp/xml-ws-addressing": "~2.0"
+        "simplesamlphp/xml-ws-addressing": "dev-bugfix/no-normalization"
     },
     "autoload": {
         "psr-4": {
