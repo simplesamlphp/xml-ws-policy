@@ -1,4 +1,5 @@
 {
+    "minimum-stability": "dev",
     "name": "simplesamlphp/xml-ws-policy",
     "description": "WS-Policy PHP library",
     "license": "LGPL-2.1-or-later",
